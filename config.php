@@ -1,6 +1,6 @@
 <?php
 // config/db.php
-// Sambungan PDO ke database `earn&learndb` melalui XAMPP
+// Sambungan PDO ke database `earn&learndb` melalui XAMPP rgdfgfgf
 
 $host = 'localhost';
 $dbname = 'earn&learndb';
